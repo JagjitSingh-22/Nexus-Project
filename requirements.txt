@@ -1,0 +1,11 @@
+fastapi[standard]
+uvicorn
+qdrant-client
+sentence-transformers
+langgraph
+langchain-community
+langchain-core
+pydantic
+httpx
+streamlit
+PyMuPDF
